@@ -1,6 +1,6 @@
-# 校企科研采购助手 · Windows x64（DSF 复孔三列版）
+# 校企医药科研助手 · Windows x64
 
-校企科研采购助手将靶点文献调研、DSF 筛选与库存核对、IAR 灰度定量和抗体/抗原询价整合在 Windows 桌面工作台中。
+校企医药科研助手将靶点文献调研、DSF 筛选与库存核对、IAR 灰度定量和抗体/抗原询价整合在 Windows 桌面工作台中。
 
 [前往最新版本下载程序和轻量源码包](https://github.com/lywlook/research-procurement-workbench/releases/latest)
 
