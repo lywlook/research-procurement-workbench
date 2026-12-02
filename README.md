@@ -6,7 +6,7 @@
 
 ## 直接运行 Windows 版
 
-1. 在本次 Release 页的 **Assets** 下下载 `ResearchProcurementWorkbench.exe`。
+1. 在本次 Release 页的 **Assets** 下下载 `Windows.x64.exe`。
 2. 在 64 位 Windows 上双击运行。EXE 已包含 Python、ImageJ 和所需运行库。
 3. 首次使用可在「项目主页」点击「打开 DSF 演示」，再点「运行工作流」。打开三列 Excel，第 1 组两孔的 ΔTm 应分别为 1.050 和 1.150 ℃。
 
